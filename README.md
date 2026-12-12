@@ -12,14 +12,15 @@ This project is a simple calculator implemented using Python. It supports basic 
 
 ## Project Structure
 ```text
-Calculator-CI/
+calculator-CI/
+│
+├── calculator.py
+├── tests/
+│   └── test_calculator.py
 ├── .github/
 │   └── workflows/
 │       └── ci.yml
-├── tests/
-│   └── test_calculator.py
-├── .gitignore
-└── calculator.py
+└── .gitignore
 ```
 
 ## Testing
